@@ -1,0 +1,25 @@
+El log analyzer pyhon es un script, es decir, un archivo o 
+secuencia corta de instrucciones que se ejecuta 
+por lo general de forma interpretada (línea por línea, 
+sin compilación previa a código máquina) 
+para automatizar tareas o controlar otro programa..
+
+
+
+Log: Es un archivo de texto común 
+donde una computadora o un programa 
+anota todo lo que va pasando, línea por línea, 
+como un diario o una bitácora.
+
+SSH (Secure Shell) es un protocolo de red 
+que te permite conectarte y controlar de f
+orma segura otro equipo o servidor a
+ distancia mediante una línea de comandos 
+ (por lo general, usando el puerto 22). 
+ Todo lo que viaja por esa conexión va 
+ cifrado para evitar que alguien lo espíe
+  o lo altere en el camino
+
+
+
+  

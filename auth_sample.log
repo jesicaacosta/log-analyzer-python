@@ -1,0 +1,8 @@
+Dec 22 10:01:02 server sshd[101]: Accepted password for jesi from 192.168.1.10 port 51234 ssh2
+Dec 22 10:02:15 server sshd[102]: Failed password for admin from 203.0.113.45 port 44120 ssh2
+Dec 22 10:02:18 server sshd[103]: Failed password for admin from 203.0.113.45 port 44121 ssh2
+Dec 22 10:02:21 server sshd[104]: Failed password for root from 203.0.113.45 port 44122 ssh2
+Dec 22 10:05:10 server sshd[105]: Failed password for user from 198.51.100.12 port 39810 ssh2
+Dec 22 10:07:44 server sshd[106]: Accepted password for jesi from 192.168.1.10 port 51290 ssh2
+
+
